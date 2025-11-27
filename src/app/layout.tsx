@@ -18,11 +18,20 @@ export const metadata: Metadata = {
     url: "https://oppam.route.xandylearning.in",
     siteName: "Oppam Family Meet",
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Oppam Family Meet - Route Guide",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Oppam Family Meet - Route Guide",
     description: "Connect with fellow aspirants and educators at the Calicut Trade Centre",
+    images: ["/opengraph-image.png"],
   },
 };
 
